@@ -1,0 +1,6 @@
+{
+  "name": "Mathura Safar – Explore the Soul of Braj Bhoomi",
+  "description": "Curated Braj Mandal heritage guide, interactive Leaflet map, 5 travel circuits, 8 clonable itineraries, offline-capable trip planner, and grounded Braj Guide for GLA University students and pilgrims.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
